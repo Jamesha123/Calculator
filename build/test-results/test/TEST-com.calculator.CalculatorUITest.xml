@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.calculator.CalculatorUITest" tests="3" skipped="0" failures="0" errors="0" timestamp="2025-09-16T02:17:08" hostname="JAMESPC" time="0.006">
+  <properties/>
+  <testcase name="Testing that writer writes the display" classname="com.calculator.CalculatorUITest" time="0.002"/>
+  <testcase name="Testing if the reader correctly reads the display" classname="com.calculator.CalculatorUITest" time="0.002"/>
+  <testcase name="Tests if a CalculatorUI is created" classname="com.calculator.CalculatorUITest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
