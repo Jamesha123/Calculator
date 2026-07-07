@@ -152,11 +152,3 @@ The native executable is self-contained (~50MB) and includes a complete Java run
 ## License
 
 This project is developed for educational purposes as part of CS 3354 coursework.
-
-## Version
-
-Current Version: 1.0
-
----
-
-*For technical support or questions about this calculator implementation, please refer to the source code documentation and unit tests.*
